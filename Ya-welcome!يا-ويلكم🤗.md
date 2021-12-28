@@ -2,9 +2,9 @@ Welcome to the spiticobeitna wiki!
 
 This is the homepage for our community. You’ll find here:
 
-* [Our Playbook](This is a broken link)
-* [Our Task List](this is a broken link)
-* [Our meetings] (this is a broken link)
+* [Our Playbook](https://github.com/yvonnedaher/spiticobeitna/wiki/Ya-welcome%21%D9%8A%D8%A7-%D9%88%D9%8A%D9%84%D9%83%D9%85%F0%9F%A4%97/)
+* [Our Task List](https://trello.com/b/tTKttONT/spiticobeitna)
+* [Our Meetings](https://trello.com/b/tTKttONT/spiticobeitna)
 
 We’re happy to discuss with anyone who resonates with us. Get in touch by sending us a message [here](this is a broken link)
 
