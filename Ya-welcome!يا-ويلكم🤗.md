@@ -11,3 +11,16 @@ Get in touch by sending us a message [here](mailto:yvonne.daher@gmail.com)
 
 Ya Welcome!
 The Spitico Beitna Gang
+
+—-
+
+مرحبا بكم في موقع ويكي spiticobeitna!
+
+هذه هي الصفحة الرئيسية لمجتمعنا. ستجد هنا:
+
+دليلنا
+قائمة مهامنا
+اجتماعاتنا
+يسعدنا أن نناقش الأمر مع أي شخص له صدى معنا. تواصل معنا عن طريق إرسال رسالة إلينا هنا
+
+اهلا وسهلا! عصابة سبيتيكو بيتنا
