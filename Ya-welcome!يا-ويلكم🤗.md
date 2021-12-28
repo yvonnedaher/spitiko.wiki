@@ -6,7 +6,8 @@ This is the homepage for our community. You’ll find here:
 * [Our Task List](https://trello.com/b/tTKttONT/spiticobeitna)
 * [Our Meetings](https://trello.com/b/tTKttONT/spiticobeitna)
 
-We’re happy to discuss with anyone who resonates with us. Get in touch by sending us a message [here](this is a broken link)
+We’re happy to discuss with anyone who resonates with us.
+Get in touch by sending us a message [here](mailto:yvonne.daher@gmail.com)
 
 Ya Welcome!
 The Spitico Beitna Gang
