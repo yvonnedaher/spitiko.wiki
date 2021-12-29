@@ -1,25 +1,54 @@
 Hello friends!
+We've been in this house for 3 seasons now.
+You have been a big part of it :-)
 
-We've had been in this house for 3 seasons now! and you have been a big part of it :-)
-Some of you have asked to come over for New Year before we thought about it and of course we are delighted you feel that way. We do too. Connecting with beautiful people and sharing beautiful moments together of joy around music and food has been there for us since the beginning.
+Some of you have asked to come over for New Year before we thought about it!
+And of course we are super happy you feel that way. We do too.
+Connecting with beautiful people and sharing beautiful moments together of joy around music and food and stories has been there for us since the beginning.
+
 We loved that our paths crossed here in Athens.
 
 And we're delighted to end the year with you.
-If you're reading this, it's that you're close to one of us.
+If you're reading this, it's that you're a close one.
 Ya welcome!
 
-We're excited and we've been putting together a beautiful event.
-We'll have some simultaneous spaces, a friend dj visiting from Beirut wants to share his music (house minimal), our dear musician friends feel like sharing music (guitar, greek), and some of us got excited and will also be singing some arabic music (like we usually end up doing anyway!).
+***
 
-We'll be suggesting an entrance fee to cover the food, the fire and a bit of the labor where possible and for whoever can contribute. We suggest 7 Euros for that!
+We're excited and have been putting together a beautiful event... _we think!_
+So here are some details!
 
-We'll have some fire and a bar.
-Speaking of which - the bar, we wanted to ask those who can pitch in this time to kindly support us. We would like to see the energy from the space translate into something that supports it to keep being an open space for us to meet occasionally.
+We'll be suggesting an entrance fee to cover the dinner & a drink.
+It will help us (as well as the bar) sustain the house cost and would give us individually a great push forward.
+We suggest 7 Euros for that!
 
-We'll have suggested prices and boxes for paying and picking up the money change.
-The suggested prices are hopefully not so expansive and totally not a reason so you don't drink and enjoy the party!
+As for the bar, we'll also have a *suggested* price list at what we think is affordable, for those who can contribute.
 
-So come and enjoy the party!
-Spitiko peoples
+The **food **will be served in the dining room through the kitchen door.
+We'll try to be on time with the food!
+Oh, and we're suggesting a system for the whole food situation to happen smoothly - we’ll tell you about it on Friday.
 
-P.S: Let us know if you have a preference/constraint for food.
+Enough with this tough part - phew.
+Let’s go back to the funnier part. It has been tough for us agreeing on asking you to pay if you can and we’re glad we agree to go for it - we do want to hear back from you if you have suggestions for options to deal with monetizing these events while keeping the spirit. But the spirit is in its essence a space of solidarity. So we’re going for it.
+
+***
+Funnier parts! The music & the mood!
+
+We'll have some parallel spaces:
+* A friend dj visiting from Beirut will share his music (house minimal) in the living room
+* And live music will be on the roof (and maybe later on downstairs)
+** Our dear musician friends wiLL share their music (guitar, greek),
+** And some of us got excited too and will sing some arabic music (like we usually end up doing anyway!)
+
+Our tastes are diverse we know ;-)
+And we like the feeling of their mingling together! 
+
+Ya Welcome!
+
+***
+
+If you’re still reading on... haha you’re awesome!
+Coooooome! WE CANNOT WAIT!
+
+The Spitiko Peoples
+
+P.S: Let us know please if you have a preference/constraint for food.
