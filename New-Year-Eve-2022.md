@@ -1,3 +1,5 @@
+Yo yo! The party might be cancelled you guys - please get in touch because gov instructions! Boooh
+
 [In arabic | بالعربي](https://github.com/yvonnedaher/spitiko/wiki/!%D8%B3%D9%87%D8%B1%D8%A9-%D8%B1%D8%A7%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D9%87)
 
 
