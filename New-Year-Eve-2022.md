@@ -40,8 +40,8 @@ Funnier parts yeey! The music & the mood!
 We'll have some parallel spaces:
 * A friend dj visiting from Beirut will share his music (house minimal) in the living room
 * And live music will be on the roof (and maybe later on downstairs)
-** Our dear musician friends wiLL share their music (guitar, greek),
-** And some of us got excited too and will sing some arabic music (like we usually end up doing anyway!)
+  * Our dear musician friends will share their music (guitar, greek),
+  * And some of us got excited too and will sing some arabic music (like we usually end up doing anyway!)
 
 Our tastes are diverse we know ;-)
 And we like the feeling of their mingling together! 
