@@ -26,6 +26,8 @@ As for the bar, we'll also have a *suggested* price list at what we think is aff
 The **food **will be served in the dining room through the kitchen door.
 We'll try to be on time with the food!
 Oh, and we're suggesting a system for the whole food situation to happen smoothly - we’ll tell you about it on Friday.
+Oh oh, one last thing! The covid situation (de merde): if you can self test before coming, please do, if you can’t no worries!
+But know many of us are not vaccinated.
 
 Enough with this tough part - phew.
 Let’s go back to the funnier part. It has been tough for us agreeing on asking you to pay if you can and we’re glad we agree to go for it - we do want to hear back from you if you have suggestions for options to deal with monetizing these events while keeping the spirit. But the spirit is in its essence a space of solidarity. So we’re going for it.
